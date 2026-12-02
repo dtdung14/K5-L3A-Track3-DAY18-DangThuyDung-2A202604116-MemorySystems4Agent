@@ -4,7 +4,7 @@
 
 - Họ và tên: Đặng Thùy Dung
 - MSSV: 2A202604116
-- Link repo và commit code đã chạy: [điền link repo] — commit: [điền hash sau khi commit bài nộp]
+- Link repo và commit code đã chạy: https://github.com/dtdung14/K5-L3B-Track3-DAY18-DangThuyDung-2A202604116-MemorySystems4Agent — commit code + log: `137b1b8`
 - Môi trường: Python 3.13.7 (`.venv`), Windows 11, chạy hoàn toàn offline.
 
 ```powershell
